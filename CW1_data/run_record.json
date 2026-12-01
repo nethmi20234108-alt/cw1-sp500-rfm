@@ -1,0 +1,26 @@
+{
+  "constituents_retrieved": "2026-11-29 12:46 UTC",
+  "study_period": "2021-01-01 to 2025-01-01 (end exclusive)",
+  "observation_date": "2024-12-31",
+  "rfm_window": "2024-10-07 to 2024-12-31",
+  "weekly_returns": 207,
+  "companies_in_list": 503,
+  "shares_retained": 486,
+  "shares_in_clustering": 486,
+  "chosen_k": {
+    "ward_rr": 2,
+    "ward_rfm": 2,
+    "km_rr": 2,
+    "km_rfm": 2
+  },
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "yfinance": "1.8.0",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "calc_version": "cw1-v1.0"
+  }
+}

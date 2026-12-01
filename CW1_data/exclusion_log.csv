@@ -1,0 +1,19 @@
+Ticker,first_date,missing_days,reason
+APP,2021-04-15,70.0,Incomplete history (listed after Jan 2021 or gaps)
+CEG,2022-01-19,263.0,Incomplete history (listed after Jan 2021 or gaps)
+COIN,2021-04-14,69.0,Incomplete history (listed after Jan 2021 or gaps)
+EXE,2021-02-10,26.0,Incomplete history (listed after Jan 2021 or gaps)
+FERG,2021-01-04,0.0,Volume of 0 or below
+GEHC,2022-12-15,492.0,Incomplete history (listed after Jan 2021 or gaps)
+GEV,2024-03-27,812.0,Incomplete history (listed after Jan 2021 or gaps)
+HOOD,2021-07-29,143.0,Incomplete history (listed after Jan 2021 or gaps)
+RDDT,2024-03-21,808.0,Incomplete history (listed after Jan 2021 or gaps)
+SOLV,2024-03-26,811.0,Incomplete history (listed after Jan 2021 or gaps)
+SW,2021-01-04,0.0,Volume of 0 or below
+VLTO,2023-10-04,692.0,Incomplete history (listed after Jan 2021 or gaps)
+^GSPC,2021-01-04,0.0,Volume of 0 or below
+FDXF,,,No data in 2021-2024 (listed after 2024)
+HONA,,,No data in 2021-2024 (listed after 2024)
+Q,,,No data in 2021-2024 (listed after 2024)
+SNDK,,,No data in 2021-2024 (listed after 2024)
+VYLR,,,No data in 2021-2024 (listed after 2024)
