@@ -1,11 +1,11 @@
 CW1 – Segmentation of S&P 500 Stocks
 Module: 6BUIS017W – CRM & CM with Business Intelligence
 How to Execute
-Open CW1_SP500_RFM.ipynb on Google Colab.
+Open CW1_SP500_RFM(1).ipynb on Google Colab.
 Choose Runtime > Run All.
 Set USE_CACHE = True to load saved data.
 Project Files
-CW1_SP500_RFM.ipynb – Python code and output.
+CW1_SP500_RFM.ipynb(1) – Python code and output.
 CW1_data/prices_daily.parquet – Daily prices of stocks.
 CW1_data/sp500_constituents_2026-11-29.csv – List of S&P 500 tickers.
 CW1_data/exclusion_log.csv and validation_log.csv – Validation output.
